@@ -32,8 +32,8 @@ kernel. Run Jupyter from the project root so the notebook can find the data.
 
 - Data types, missing values, duplicates and reporting trends.
 - Airports, animals, flight phases and reported aircraft damage.
-- Pearson correlations between height, speed and distance for all rows with
-  those three values present.
+- Pearson correlations across all continuous parameters: height, speed,
+  distance, fatalities and injuries, using pairwise-complete observations.
 - All matching turtle reports, analyzed separately by year, state, airport,
   month and species, including changes in data quality over time.
 
